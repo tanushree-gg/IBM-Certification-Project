@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Tanushree Ghosh | Portfolio</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header" id="home">
+    <div class="identity">
+      <p class="name">Tanushree Ghosh</p>
+      <p class="contact">✉ <a href="mailto:tanushreeg487@gmail.com">tanushreeg487@gmail.com</a></p>
+    </div>
+    <nav aria-label="Main">
+      <a href="#about-me">About me</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#recommendations">Recommendations</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="about-me" class="about">
+      <div class="avatar" aria-hidden="true">TG</div>
+      <div>
+        <h1>Hi, I'm Tanushree Ghosh</h1>
+        <p>
+          I'm a first-year B.Tech Computer Science and Engineering student. I like building
+          practical software and clean interfaces, and I'm exploring frontend development,
+          image processing and data-driven projects. I code in C, Java and JavaScript.
+        </p>
+      </div>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <!-- TODO: add a GitHub link to each project -->
+      <ul class="project-list">
+        <li>
+          <h3>Resume Best Picker</h3>
+          <p>Screens and ranks resumes by scoring them against keywords for a job role.</p>
+        </li>
+        <li>
+          <h3>Rainfall Predictor</h3>
+          <p>Estimates rainfall likelihood from historical weather parameters.</p>
+        </li>
+        <li>
+          <h3>Image Processor</h3>
+          <p>Applies grayscale, brightness, edge detection and resize filters to images.</p>
+        </li>
+        <li>
+          <h3>Lane Extractor</h3>
+          <p>Finds lane markings in road images using HSV filtering, Canny edges and a region of interest, built with OpenCV.</p>
+        </li>
+      </ul>
+    </section>
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <ul class="skill-grid">
+        <li><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="" width="40" height="40" />HTML</li>
+        <li><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="" width="40" height="40" />CSS</li>
+        <li><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="" width="40" height="40" />JavaScript</li>
+        <li><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="" width="40" height="40" />Java</li>
+        <li><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" alt="" width="40" height="40" />C</li>
+        <li><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="" width="40" height="40" />Python</li>
+      </ul>
+    </section>
+
+    <section id="recommendations">
+      <h2>Recommendations</h2>
+      <div id="recommendation-list" class="recommendation-list" aria-live="polite">
+        <p id="empty-note" class="empty">No recommendations yet. Be the first to leave one below.</p>
+      </div>
+
+      <form id="recommendation-form" class="form">
+        <h3>Leave a recommendation</h3>
+        <label for="rec-name">Name (optional)</label>
+        <input id="rec-name" type="text" autocomplete="name" />
+        <label for="rec-message">Message</label>
+        <textarea id="rec-message" rows="6" required></textarea>
+        <button type="submit">Post recommendation</button>
+      </form>
+    </section>
+  </main>
+
+  <a class="to-top" href="#home" aria-label="Back to top">↑</a>
+
+  <dialog id="thanks">
+    <p>Thanks for leaving a recommendation!</p>
+    <button type="button" id="thanks-close">Close</button>
+  </dialog>
+</body>
+</html>

@@ -1,0 +1,166 @@
+:root {
+  --purple: #7600bc;
+  --purple-light: #e8bcf0;
+  --text: #2b2b2b;
+  --muted: #666;
+  --border: #d9d9d9;
+  font-family: "Trebuchet MS", "Lucida Sans", Arial, sans-serif;
+  color: var(--text);
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; scroll-padding-top: 6rem; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+body { margin: 0; line-height: 1.6; }
+
+:focus-visible { outline: 3px solid var(--purple); outline-offset: 3px; }
+
+/* Header */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1rem 2rem;
+  background: var(--purple);
+  color: #fff;
+}
+.name { margin: 0; font-size: 1.75rem; font-weight: bold; }
+.contact { margin: 0; font-size: 0.95rem; font-style: italic; }
+.site-header nav { display: flex; flex-wrap: wrap; gap: 0.25rem 1rem; }
+.site-header nav a { color: #eee; padding: 0.5rem; text-decoration: none; }
+.site-header nav a:hover { color: #fff; text-decoration: underline; }
+
+/* Layout */
+main { max-width: 64rem; margin: 0 auto; padding: 0 1.5rem 4rem; }
+section { padding-top: 3rem; }
+h1, h2, h3 { color: var(--purple); line-height: 1.2; }
+h2 { font-size: 2.25rem; margin: 0 0 1.5rem; }
+h3 { font-size: 1.25rem; margin: 0 0 0.25rem; }
+
+/* About */
+.about { display: flex; flex-wrap: wrap; align-items: center; gap: 2rem; }
+.about > div:last-child { flex: 1 1 22rem; }
+.about h1 { font-size: clamp(2rem, 6vw, 3.5rem); margin: 0 0 1rem; }
+.about p { font-size: 1.2rem; color: var(--muted); margin: 0; }
+.avatar {
+  display: grid;
+  place-items: center;
+  width: 12rem;
+  height: 12rem;
+  border-radius: 50%;
+  background: var(--purple-light);
+  color: var(--purple);
+  font-size: 3.5rem;
+  font-weight: bold;
+}
+
+/* Projects */
+.project-list { list-style: none; margin: 0; padding: 0; }
+.project-list li { padding: 1rem 0; border-bottom: 1px solid var(--border); }
+.project-list li:last-child { border-bottom: 0; }
+.project-list p { margin: 0; font-size: 1.1rem; }
+
+/* Skills */
+.skill-grid {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(9rem, 1fr));
+  gap: 1rem;
+}
+.skill-grid li {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 1rem;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  font-weight: bold;
+}
+
+/* Recommendations */
+.recommendation-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(18rem, 1fr));
+  gap: 1rem;
+  margin-bottom: 2.5rem;
+}
+.recommendation {
+  margin: 0;
+  padding: 1.25rem;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  font-style: italic;
+}
+.recommendation footer { margin-top: 0.75rem; font-style: normal; font-size: 0.9rem; color: var(--muted); }
+.empty { color: var(--muted); grid-column: 1 / -1; margin: 0; }
+
+/* Form */
+.form {
+  display: grid;
+  gap: 0.5rem;
+  max-width: 36rem;
+  padding: 1.5rem;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+}
+.form h3 { margin-bottom: 0.5rem; }
+.form label { font-weight: bold; }
+.form input, .form textarea {
+  width: 100%;
+  padding: 0.6rem;
+  font: inherit;
+  border: 1px solid #999;
+  border-radius: 4px;
+}
+
+/* Buttons */
+button {
+  justify-self: start;
+  padding: 0.6rem 1.25rem;
+  font: inherit;
+  color: var(--purple);
+  background: #fff;
+  border: 1px solid var(--purple);
+  border-radius: 6px;
+  cursor: pointer;
+}
+button:hover { color: #fff; background: var(--purple); }
+
+/* Back to top */
+.to-top {
+  position: fixed;
+  right: 1.5rem;
+  bottom: 1.5rem;
+  display: grid;
+  place-items: center;
+  width: 3rem;
+  height: 3rem;
+  border-radius: 50%;
+  background: var(--purple);
+  color: #fff;
+  font-size: 1.5rem;
+  text-decoration: none;
+}
+
+/* Dialog */
+dialog { max-width: 22rem; padding: 1.5rem; border: 0; border-radius: 8px; background: var(--purple-light); text-align: center; }
+dialog::backdrop { background: rgba(0, 0, 0, 0.4); }
+dialog button { justify-self: center; margin-top: 0.5rem; }
+
+@media (max-width: 40rem) {
+  .site-header { padding: 1rem; }
+  .avatar { width: 9rem; height: 9rem; font-size: 2.5rem; }
+}
+
+.contact a { color: inherit; }
+.contact a:hover { text-decoration: none; }
