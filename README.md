@@ -2,7 +2,6 @@ Tanushree Ghosh | Portfolio Website
 
 A responsive personal portfolio built with plain HTML, CSS and JavaScript as the final project for the IBM course Introduction to Web Development with HTML, CSS, JavaScript on Coursera.
 
-Live site: https://tanushree-gg.github.io/IBM-Certification-Project/
 
 Home and projects
 
